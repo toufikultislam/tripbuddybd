@@ -1,0 +1,55 @@
+{
+"version":1,"updated":"2026-12-18",
+"disclaimer":{"bn":"সব দাম আনুমানিক ও হাতে সংগৃহীত (লাইভ নয়)। বুকিং বা যাত্রার আগে সংশ্লিষ্ট প্ল্যাটফর্মে যাচাই করুন।","en":"All prices are curated estimates (not live). Verify on the platform before booking or travelling."},
+"offers":[
+{"id":"none","name":{"bn":"কোনো অফার নয়","en":"No offer"},"percent":0,"max":0,"applies":[]},
+{"id":"bkash","name":{"bn":"bKash","en":"bKash"},"percent":5,"max":300,"applies":["ride","food"]},
+{"id":"nagad","name":{"bn":"Nagad","en":"Nagad"},"percent":5,"max":250,"applies":["ride","food"]},
+{"id":"card","name":{"bn":"ব্যাংক কার্ড","en":"Bank card"},"percent":10,"max":1000,"applies":["hotel"]}
+],
+"destinations":{
+"coxsbazar":{"status":"active","updated":"2026-12-18","name":{"bn":"কক্সবাজার","en":"Cox's Bazar"},
+ "hotels":[
+ {"id":"budget","name":{"bn":"বাজেট গেস্টহাউস (কলাতলী–লাবণী)","en":"Budget guesthouse (Kolatoli–Laboni)"},"min":1200,"typ":1800,"max":2500},
+ {"id":"mid","name":{"bn":"মিড-রেঞ্জ এসি হোটেল","en":"Mid-range AC hotel"},"min":3500,"typ":5000,"max":7000},
+ {"id":"premium","name":{"bn":"বিচফ্রন্ট রিসোর্ট","en":"Beachfront resort"},"min":9000,"typ":13000,"max":20000}],
+ "hotelLinks":[{"label":"Booking.com","url":"https://www.booking.com/searchresults.html?ss=Cox%27s+Bazar"},{"label":"Google Hotels","url":"https://www.google.com/travel/hotels/Cox%27s%20Bazar"},{"label":"Google Maps","url":"https://www.google.com/maps/search/?api=1&query=hotels+in+Cox%27s+Bazar"}],
+ "ride":{"variance":[0.9,1.2],
+  "modes":[
+  {"id":"bike","name":{"bn":"বাইক রাইড","en":"Bike ride"},"base":30,"perKm":14,"min":50,"cap":1},
+  {"id":"cng","name":{"bn":"সিএনজি অটোরিকশা","en":"CNG auto-rickshaw"},"base":40,"perKm":22,"min":60,"cap":3},
+  {"id":"car","name":{"bn":"প্রাইভেট কার / মাইক্রো","en":"Private car / microbus"},"base":100,"perKm":35,"min":200,"cap":4}],
+  "routes":[
+  {"id":"r1","label":{"bn":"বিমানবন্দর → কলাতলী","en":"Airport → Kolatoli"},"from":"Cox's Bazar Airport","to":"Kolatoli Beach, Cox's Bazar","km":4},
+  {"id":"r2","label":{"bn":"লাবণী → হিমছড়ি","en":"Laboni → Himchori"},"from":"Laboni Beach, Cox's Bazar","to":"Himchori, Cox's Bazar","km":12},
+  {"id":"r3","label":{"bn":"লাবণী → ইনানী","en":"Laboni → Inani"},"from":"Laboni Beach, Cox's Bazar","to":"Inani Beach","km":32}],
+  "links":[{"label":"Pathao","url":"https://pathao.com/"},{"label":"Uber","url":"https://www.uber.com/bd/en/"}]},
+ "food":{"tiers":[
+  {"id":"budget","name":{"bn":"বাজেট (স্থানীয় হোটেল)","en":"Budget (local eateries)"},"min":400,"typ":550,"max":700},
+  {"id":"mid","name":{"bn":"মিড-রেঞ্জ রেস্টুরেন্ট","en":"Mid-range restaurants"},"min":800,"typ":1100,"max":1400},
+  {"id":"premium","name":{"bn":"প্রিমিয়াম / সি-ফুড","en":"Premium / seafood"},"min":1800,"typ":2300,"max":3000}],
+  "links":[{"label":"Google Maps","url":"https://www.google.com/maps/search/?api=1&query=restaurants+in+Cox%27s+Bazar"},{"label":"foodpanda","url":"https://www.foodpanda.com.bd/"}]}},
+"sylhet":{"status":"active","updated":"2026-12-18","name":{"bn":"সিলেট","en":"Sylhet"},
+ "hotels":[
+ {"id":"budget","name":{"bn":"বাজেট হোটেল","en":"Budget hotel"},"min":1000,"typ":1500,"max":2200},
+ {"id":"mid","name":{"bn":"মিড-রেঞ্জ এসি হোটেল","en":"Mid-range AC hotel"},"min":3000,"typ":4200,"max":6000},
+ {"id":"premium","name":{"bn":"প্রিমিয়াম / রিসোর্ট","en":"Premium / resort"},"min":7000,"typ":10000,"max":15000}],
+ "hotelLinks":[{"label":"Booking.com","url":"https://www.booking.com/searchresults.html?ss=Sylhet"},{"label":"Google Hotels","url":"https://www.google.com/travel/hotels/Sylhet"},{"label":"Google Maps","url":"https://www.google.com/maps/search/?api=1&query=hotels+in+Sylhet"}],
+ "ride":{"variance":[0.9,1.25],
+  "modes":[
+  {"id":"bike","name":{"bn":"বাইক রাইড","en":"Bike ride"},"base":30,"perKm":14,"min":50,"cap":1},
+  {"id":"cng","name":{"bn":"সিএনজি অটোরিকশা","en":"CNG auto-rickshaw"},"base":40,"perKm":22,"min":60,"cap":3},
+  {"id":"car","name":{"bn":"প্রাইভেট কার (আউটস্টেশন)","en":"Private car (outstation)"},"base":150,"perKm":30,"min":400,"cap":4}],
+  "routes":[
+  {"id":"r1","label":{"bn":"বিমানবন্দর → জিন্দাবাজার","en":"Airport → Zindabazar"},"from":"Osmani International Airport, Sylhet","to":"Zindabazar, Sylhet","km":7},
+  {"id":"r2","label":{"bn":"জিন্দাবাজার → রাতারগুল","en":"Zindabazar → Ratargul"},"from":"Zindabazar, Sylhet","to":"Ratargul Swamp Forest","km":26},
+  {"id":"r3","label":{"bn":"জিন্দাবাজার → জাফলং","en":"Zindabazar → Jaflong"},"from":"Zindabazar, Sylhet","to":"Jaflong, Sylhet","km":60}],
+  "links":[{"label":"Pathao","url":"https://pathao.com/"},{"label":"Uber","url":"https://www.uber.com/bd/en/"}]},
+ "food":{"tiers":[
+  {"id":"budget","name":{"bn":"বাজেট (স্থানীয় হোটেল)","en":"Budget (local eateries)"},"min":350,"typ":480,"max":600},
+  {"id":"mid","name":{"bn":"মিড-রেঞ্জ রেস্টুরেন্ট","en":"Mid-range restaurants"},"min":700,"typ":950,"max":1200},
+  {"id":"premium","name":{"bn":"প্রিমিয়াম ডাইনিং","en":"Premium dining"},"min":1500,"typ":2000,"max":2600}],
+  "links":[{"label":"Google Maps","url":"https://www.google.com/maps/search/?api=1&query=restaurants+in+Sylhet"},{"label":"foodpanda","url":"https://www.foodpanda.com.bd/"}]}},
+"sajek":{"status":"coming_soon","name":{"bn":"সাজেক","en":"Sajek"}},
+"bandarban":{"status":"coming_soon","name":{"bn":"বান্দরবান","en":"Bandarban"}}
+}}
