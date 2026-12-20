@@ -1,0 +1,110 @@
+{
+ "updated": "2026-12-20",
+ "ride": [
+  {
+   "id": "pathao",
+   "name": "Pathao",
+   "logo": "/logo-pathao.png",
+   "factor": 1.0,
+   "url": "https://pathao.com/"
+  },
+  {
+   "id": "uber",
+   "name": "Uber",
+   "logo": "/logo-uber.png",
+   "factor": 1.08,
+   "url": "https://www.uber.com/bd/en/"
+  },
+  {
+   "id": "indrive",
+   "name": "inDrive",
+   "logo": "/logo-indrive.png",
+   "factor": 0.94,
+   "url": "https://indrive.com/",
+   "nb": "ভাড়া দরদাম করা যায়",
+   "ne": "Fare is negotiable"
+  },
+  {
+   "id": "obhai",
+   "name": "Obhai",
+   "logo": "/logo-obhai.png",
+   "factor": 1.02,
+   "url": "https://www.obhai.com.bd/"
+  }
+ ],
+ "hotel": [
+  {
+   "id": "booking",
+   "name": "Booking.com",
+   "logo": "/logo-booking.png",
+   "factor": 1.0,
+   "url": "https://www.booking.com/searchresults.html?ss={q}"
+  },
+  {
+   "id": "agoda",
+   "name": "Agoda",
+   "logo": "/logo-agoda.png",
+   "factor": 0.96,
+   "url": "https://www.agoda.com/"
+  },
+  {
+   "id": "gozayaan",
+   "name": "GoZayaan",
+   "logo": "/logo-gozayaan.png",
+   "factor": 0.97,
+   "url": "https://gozayaan.com/"
+  },
+  {
+   "id": "sharetrip",
+   "name": "ShareTrip",
+   "logo": "/logo-sharetrip.png",
+   "factor": 0.99,
+   "url": "https://www.sharetrip.net/"
+  },
+  {
+   "id": "makemytrip",
+   "name": "MakeMyTrip",
+   "logo": "/logo-makemytrip.png",
+   "factor": 1.04,
+   "url": "https://www.makemytrip.com/hotels/"
+  }
+ ],
+ "food": [
+  {
+   "id": "foodi",
+   "name": "Foodi",
+   "logo": "/logo-foodi.png",
+   "factor": 1.06,
+   "url": "https://foodi.com.bd/"
+  },
+  {
+   "id": "foodpanda",
+   "name": "foodpanda",
+   "logo": "/logo-foodpanda.png",
+   "factor": 1.1,
+   "url": "https://www.foodpanda.com.bd/"
+  },
+  {
+   "id": "pathaofood",
+   "name": "Pathao Food",
+   "logo": "/logo-pathao.png",
+   "factor": 1.08,
+   "url": "https://pathao.com/"
+  },
+  {
+   "id": "hungrynaki",
+   "name": "HungryNaki",
+   "logo": "/logo-hungrynaki.png",
+   "factor": 1.12,
+   "url": "https://hungrynaki.com/"
+  },
+  {
+   "id": "ubereats",
+   "name": "Uber Eats",
+   "logo": "/logo-ubereats.png",
+   "factor": 1.15,
+   "url": "https://www.ubereats.com/",
+   "enabled": false
+  }
+ ]
+}

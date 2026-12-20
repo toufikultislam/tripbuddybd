@@ -1,0 +1,619 @@
+{
+"updated": "2026-12-20",
+"fx": {
+"usdBdt": 122,
+"updated": "2026-12-20"
+},
+"places": [
+{
+"id": "p1",
+"bn": "আহসান মঞ্জিল",
+"en": "Ahsan Manzil",
+"ab": "কুমারটুলী, পুরান ঢাকা",
+"ae": "Kumartuli, Old Dhaka",
+"nb": "বুড়িগঙ্গার তীরে নবাবদের গোলাপি প্রাসাদ ও জাদুঘর",
+"ne": "Pink palace-museum of the Dhaka Nawabs on the Buriganga",
+"fee": {
+"a": 20,
+"c": 10,
+"t": 200
+}
+},
+{
+"id": "p2",
+"bn": "লালবাগ কেল্লা",
+"en": "Lalbagh Fort",
+"ab": "লালবাগ, পুরান ঢাকা",
+"ae": "Lalbagh, Old Dhaka",
+"nb": "মুঘল আমলের অসমাপ্ত দুর্গ, মসজিদ ও পরীবিবির সমাধি",
+"ne": "Unfinished Mughal fort with a mosque and Pari Bibi's tomb",
+"fee": {
+"a": 20,
+"c": 10,
+"t": 200
+}
+},
+{
+"id": "p3",
+"bn": "জাতীয় সংসদ ভবন",
+"en": "Jatiya Sangsad Bhaban",
+"ab": "শেরেবাংলা নগর",
+"ae": "Sher-e-Bangla Nagar",
+"nb": "লুই কান-এর নকশায় বিখ্যাত স্থাপত্য",
+"ne": "Louis Kahn's landmark parliament complex",
+"fee": {
+"a": null,
+"c": null,
+"t": null
+}
+},
+{
+"id": "p4",
+"bn": "জাতীয় স্মৃতিসৌধ",
+"en": "National Martyrs' Memorial",
+"ab": "সাভার",
+"ae": "Savar",
+"nb": "মুক্তিযুদ্ধের শহীদদের স্মরণে স্মৃতিসৌধ",
+"ne": "Memorial to the Liberation War martyrs",
+"fee": {
+"a": 0,
+"c": 0,
+"t": 0
+}
+},
+{
+"id": "p5",
+"bn": "হাতিরঝিল",
+"en": "Hatirjheel",
+"ab": "তেজগাঁও–রামপুরা",
+"ae": "Tejgaon–Rampura",
+"nb": "লেকের ধারে হাঁটা ও নৌভ্রমণের জায়গা",
+"ne": "Lakeside promenade with boat rides",
+"fee": {
+"a": 0,
+"c": 0,
+"t": 0
+}
+},
+{
+"id": "p6",
+"bn": "ধানমন্ডি লেক",
+"en": "Dhanmondi Lake",
+"ab": "ধানমন্ডি",
+"ae": "Dhanmondi",
+"nb": "বিকেলের হাঁটা, ফুচকা ও চটপটির আড্ডা",
+"ne": "Evening walks and street-food hangout",
+"fee": {
+"a": 0,
+"c": 0,
+"t": 0
+}
+},
+{
+"id": "p7",
+"bn": "রমনা পার্ক",
+"en": "Ramna Park",
+"ab": "রমনা",
+"ae": "Ramna",
+"nb": "শহরের মাঝের সবুজ উদ্যান",
+"ne": "Green park in central Dhaka",
+"fee": {
+"a": 0,
+"c": 0,
+"t": 0
+}
+},
+{
+"id": "p8",
+"bn": "সোহরাওয়ার্দী উদ্যান",
+"en": "Suhrawardy Udyan",
+"ab": "শাহবাগ",
+"ae": "Shahbag",
+"nb": "ঐতিহাসিক ৭ মার্চের ভাষণের স্থান",
+"ne": "Historic site of the 7 March speech",
+"fee": {
+"a": 0,
+"c": 0,
+"t": 0
+}
+},
+{
+"id": "p9",
+"bn": "বঙ্গবন্ধু জাদুঘর",
+"en": "Bangabandhu Memorial Museum",
+"ab": "ধানমন্ডি ৩২",
+"ae": "Dhanmondi 32",
+"nb": "বঙ্গবন্ধুর বাসভবনে স্থাপিত জাদুঘর",
+"ne": "Museum in Bangabandhu's former residence",
+"fee": {
+"a": 20,
+"c": 10,
+"t": 200
+}
+},
+{
+"id": "p10",
+"bn": "জাতীয় জাদুঘর",
+"en": "National Museum",
+"ab": "শাহবাগ",
+"ae": "Shahbag",
+"nb": "বাংলাদেশের ইতিহাস ও শিল্পকলার সংগ্রহ",
+"ne": "Collections of Bangladeshi history and art",
+"fee": {
+"a": 20,
+"c": 10,
+"t": 200
+}
+},
+{
+"id": "p11",
+"bn": "তারা মসজিদ",
+"en": "Star Mosque",
+"ab": "আরমানিটোলা, পুরান ঢাকা",
+"ae": "Armanitola, Old Dhaka",
+"nb": "চীনামাটির তারা-নকশায় সাজানো মসজিদ",
+"ne": "Mosque decorated with china-mosaic stars",
+"fee": {
+"a": 0,
+"c": 0,
+"t": 0
+}
+},
+{
+"id": "p12",
+"bn": "বায়তুল মোকাররম",
+"en": "Baitul Mukarram",
+"ab": "পল্টন",
+"ae": "Paltan",
+"nb": "দেশের জাতীয় মসজিদ",
+"ne": "The national mosque of Bangladesh",
+"fee": {
+"a": 0,
+"c": 0,
+"t": 0
+}
+},
+{
+"id": "p13",
+"bn": "চন্দ্রিমা উদ্যান",
+"en": "Chandrima Uddan",
+"ab": "শেরেবাংলা নগর",
+"ae": "Sher-e-Bangla Nagar",
+"nb": "খোলা উদ্যান ও জিয়া স্মৃতি কমপ্লেক্স",
+"ne": "Open park with the Zia Memorial Complex",
+"fee": {
+"a": 0,
+"c": 0,
+"t": 0
+}
+},
+{
+"id": "p14",
+"bn": "কেন্দ্রীয় শহীদ মিনার",
+"en": "Central Shaheed Minar",
+"ab": "ঢাকা বিশ্ববিদ্যালয় এলাকা",
+"ae": "Dhaka University area",
+"nb": "ভাষা আন্দোলনের স্মৃতিস্তম্ভ",
+"ne": "Monument of the Language Movement",
+"fee": {
+"a": 0,
+"c": 0,
+"t": 0
+}
+},
+{
+"id": "p15",
+"bn": "মুক্তিযুদ্ধ জাদুঘর",
+"en": "Liberation War Museum",
+"ab": "আগারগাঁও",
+"ae": "Agargaon",
+"nb": "১৯৭১ সালের দলিল ও নিদর্শনের সংগ্রহ",
+"ne": "Documents and relics of the 1971 war",
+"fee": {
+"a": 50,
+"c": 25,
+"t": 500
+}
+},
+{
+"id": "p16",
+"bn": "বলধা গার্ডেন",
+"en": "Baldha Garden",
+"ab": "ওয়ারী",
+"ae": "Wari",
+"nb": "বিরল উদ্ভিদের ঐতিহাসিক বাগান",
+"ne": "Historic botanical garden",
+"fee": {
+"a": 20,
+"c": 10,
+"t": 200
+}
+},
+{
+"id": "p17",
+"bn": "সদরঘাট",
+"en": "Sadarghat",
+"ab": "সদরঘাট, পুরান ঢাকা",
+"ae": "Sadarghat, Old Dhaka",
+"nb": "বুড়িগঙ্গার নদীবন্দর ও নৌকাভ্রমণ",
+"ne": "River port and Buriganga boat rides",
+"fee": {
+"a": 0,
+"c": 0,
+"t": 0
+}
+},
+{
+"id": "p18",
+"bn": "ঢাকেশ্বরী মন্দির",
+"en": "Dhakeshwari Temple",
+"ab": "ঢাকেশ্বরী",
+"ae": "Dhakeshwari",
+"nb": "জাতীয় মন্দির, ঢাকার প্রাচীন হিন্দু মন্দির",
+"ne": "National temple, one of Dhaka's oldest",
+"fee": {
+"a": 0,
+"c": 0,
+"t": 0
+}
+},
+{
+"id": "p19",
+"bn": "আর্মেনিয়ান গির্জা",
+"en": "Armenian Church",
+"ab": "আরমানিটোলা",
+"ae": "Armanitola",
+"nb": "১৮শ শতকের আর্মেনীয় গির্জা",
+"ne": "18th-century Armenian church",
+"fee": {
+"a": 0,
+"c": 0,
+"t": 0
+}
+},
+{
+"id": "p20",
+"bn": "কার্জন হল",
+"en": "Curzon Hall",
+"ab": "ঢাকা বিশ্ববিদ্যালয়",
+"ae": "Dhaka University",
+"nb": "ইন্দো-সারাসেনিক স্থাপত্যের ভবন",
+"ne": "Indo-Saracenic style building",
+"fee": {
+"a": 0,
+"c": 0,
+"t": 0
+}
+}
+],
+"foods": [
+{
+"id": "f1",
+"bn": "হাজী বিরিয়ানি",
+"en": "Haji Biryani",
+"ab": "নাজিরা বাজার, পুরান ঢাকা",
+"ae": "Nazira Bazar, Old Dhaka",
+"price": 400,
+"nb": "পুরান ঢাকার সুপরিচিত কাচ্চি বিরিয়ানি",
+"ne": "Well-known Old Dhaka kacchi biryani",
+"rest": true,
+"ord": true
+},
+{
+"id": "f2",
+"bn": "ফখরুদ্দিন বিরিয়ানি",
+"en": "Fakruddin Biryani",
+"ab": "একাধিক শাখা",
+"ae": "Multiple branches",
+"price": 450,
+"nb": "জনপ্রিয় কাচ্চি ও তেহারি",
+"ne": "Popular kacchi and tehari",
+"rest": true,
+"ord": true
+},
+{
+"id": "f3",
+"bn": "কাচ্চি ভাই",
+"en": "Kacchi Bhai",
+"ab": "একাধিক শাখা",
+"ae": "Multiple branches",
+"price": 500,
+"nb": "কাচ্চি বিরিয়ানির জনপ্রিয় চেইন",
+"ne": "Popular kacchi biryani chain",
+"rest": true,
+"ord": true
+},
+{
+"id": "f4",
+"bn": "সুলতান'স ডাইন",
+"en": "Sultan's Dine",
+"ab": "একাধিক শাখা",
+"ae": "Multiple branches",
+"price": 550,
+"nb": "কাচ্চি ও বাঙালি খাবার",
+"ne": "Kacchi and Bengali dishes",
+"rest": true,
+"ord": true
+},
+{
+"id": "f5",
+"bn": "স্টার কাবাব",
+"en": "Star Kabab",
+"ab": "একাধিক শাখা",
+"ae": "Multiple branches",
+"price": 350,
+"nb": "কাবাব ও পরোটার পরিচিত দোকান",
+"ne": "Known for kababs and parathas",
+"rest": true,
+"ord": true
+},
+{
+"id": "f6",
+"bn": "বাকরখানি ও চা",
+"en": "Bakarkhani & tea",
+"ab": "পুরান ঢাকা",
+"ae": "Old Dhaka",
+"price": 120,
+"nb": "সকালের নাস্তায় ঐতিহ্যবাহী বাকরখানি",
+"ne": "Traditional Old Dhaka breakfast",
+"rest": false
+},
+{
+"id": "f7",
+"bn": "ফুচকা–চটপটি",
+"en": "Fuchka & chotpoti",
+"ab": "ধানমন্ডি লেক",
+"ae": "Dhanmondi Lake",
+"price": 100,
+"nb": "রাস্তার জনপ্রিয় নাস্তা",
+"ne": "Classic street snack",
+"rest": false
+},
+{
+"id": "f8",
+"bn": "তেহারি–বোরহানি",
+"en": "Tehari & borhani",
+"ab": "পুরান ঢাকা",
+"ae": "Old Dhaka",
+"price": 280,
+"nb": "মসলাদার তেহারির সঙ্গে বোরহানি",
+"ne": "Spiced tehari with borhani",
+"rest": false
+},
+{
+"id": "f9",
+"bn": "ঢাকাই খিচুড়ি–ভুনা",
+"en": "Dhakai khichuri",
+"ab": "গুলশান–বনানী",
+"ae": "Gulshan–Banani",
+"price": 350,
+"nb": "বৃষ্টির দিনের প্রিয় খাবার",
+"ne": "Rainy-day favourite",
+"rest": false,
+"ord": true
+},
+{
+"id": "f10",
+"bn": "ইলিশ–ভাত সেট",
+"en": "Hilsa & rice set",
+"ab": "মাঝারি রেস্টুরেন্ট",
+"ae": "Mid-range restaurants",
+"price": 850,
+"nb": "ইলিশ মাছ, ভাত ও ভর্তা",
+"ne": "Hilsa fish with rice and bhorta",
+"rest": false,
+"ord": true
+},
+{
+"id": "f11",
+"bn": "কাবাব–পরোটা",
+"en": "Kabab & paratha",
+"ab": "বনানী–গুলশান",
+"ae": "Banani–Gulshan",
+"price": 450,
+"nb": "সন্ধ্যার আড্ডার জনপ্রিয় খাবার",
+"ne": "Popular evening meal",
+"rest": false,
+"ord": true
+},
+{
+"id": "f12",
+"bn": "শর্মা ও রোল",
+"en": "Shawarma & rolls",
+"ab": "ধানমন্ডি–গুলশান",
+"ae": "Dhanmondi–Gulshan",
+"price": 220,
+"nb": "দ্রুত ও সাশ্রয়ী খাবার",
+"ne": "Quick, budget-friendly bite",
+"rest": false,
+"ord": true
+},
+{
+"id": "f13",
+"bn": "জিলাপি ও মিষ্টি",
+"en": "Jilapi & sweets",
+"ab": "চকবাজার, পুরান ঢাকা",
+"ae": "Chawkbazar, Old Dhaka",
+"price": 120,
+"nb": "ঐতিহ্যবাহী মিষ্টি",
+"ne": "Traditional sweets",
+"rest": false
+},
+{
+"id": "f14",
+"bn": "ক্যাফে ও কফি",
+"en": "Café & coffee",
+"ab": "বনানী–ধানমন্ডি",
+"ae": "Banani–Dhanmondi",
+"price": 380,
+"nb": "আড্ডা ও কাজের জন্য আরামদায়ক",
+"ne": "Comfortable for hangouts and work",
+"rest": false,
+"ord": true
+},
+{
+"id": "f15",
+"bn": "ঝালমুড়ি–ভর্তা",
+"en": "Jhalmuri & bhorta",
+"ab": "রমনা পার্ক",
+"ae": "Ramna Park",
+"price": 60,
+"nb": "পার্কের পাশে সস্তা নাস্তা",
+"ne": "Cheap snack by the park",
+"rest": false
+},
+{
+"id": "f16",
+"bn": "মাছ–ভাত (স্থানীয় হোটেল)",
+"en": "Fish & rice (local)",
+"ab": "মতিঝিল–পল্টন",
+"ae": "Motijheel–Paltan",
+"price": 220,
+"nb": "অফিসপাড়ার ভাতের হোটেল",
+"ne": "Office-district rice meal",
+"rest": false
+}
+],
+"hotels": [
+{
+"id": "h1",
+"bn": "প্যান প্যাসিফিক সোনারগাঁও",
+"en": "Pan Pacific Sonargaon",
+"ab": "কারওয়ান বাজার",
+"ae": "Karwan Bazar",
+"min": 14000,
+"max": 24000,
+"stars": 5
+},
+{
+"id": "h2",
+"bn": "র‍্যাডিসন ব্লু ঢাকা ওয়াটার গার্ডেন",
+"en": "Radisson Blu Dhaka Water Garden",
+"ab": "ঢাকা সেনানিবাস",
+"ae": "Dhaka Cantonment",
+"min": 13000,
+"max": 22000,
+"stars": 5
+},
+{
+"id": "h3",
+"bn": "দ্য ওয়েস্টিন ঢাকা",
+"en": "The Westin Dhaka",
+"ab": "গুলশান",
+"ae": "Gulshan",
+"min": 14000,
+"max": 23000,
+"stars": 5
+},
+{
+"id": "h4",
+"bn": "ইন্টারকন্টিনেন্টাল ঢাকা",
+"en": "InterContinental Dhaka",
+"ab": "মিন্টো রোড, রমনা",
+"ae": "Minto Road, Ramna",
+"min": 13000,
+"max": 21000,
+"stars": 5
+},
+{
+"id": "h5",
+"bn": "লো মেরিদিয়ান ঢাকা",
+"en": "Le Méridien Dhaka",
+"ab": "বিমানবন্দর সড়ক",
+"ae": "Airport Road",
+"min": 12000,
+"max": 20000,
+"stars": 5
+},
+{
+"id": "h6",
+"bn": "ঢাকা রিজেন্সি হোটেল",
+"en": "Dhaka Regency Hotel",
+"ab": "বিমানবন্দর সড়ক",
+"ae": "Airport Road",
+"min": 8000,
+"max": 14000,
+"stars": 5
+},
+{
+"id": "h7",
+"bn": "লেকশোর হোটেল",
+"en": "Lakeshore Hotel",
+"ab": "গুলশান",
+"ae": "Gulshan",
+"min": 7000,
+"max": 12000,
+"stars": 5
+},
+{
+"id": "h8",
+"bn": "হোটেল সারিনা",
+"en": "Hotel Sarina",
+"ab": "বনানী–গুলশান",
+"ae": "Banani–Gulshan",
+"min": 6000,
+"max": 10000,
+"stars": 4
+},
+{
+"id": "h9",
+"bn": "পূর্বাণী ইন্টারন্যাশনাল",
+"en": "Purbani International",
+"ab": "দিলকুশা, মতিঝিল",
+"ae": "Dilkusha, Motijheel",
+"min": 4000,
+"max": 7500,
+"stars": 4
+},
+{
+"id": "h10",
+"bn": "গুলশান–বনানীর মিড-রেঞ্জ হোটেল",
+"en": "Mid-range hotels, Gulshan–Banani",
+"ab": "গুলশান–বনানী",
+"ae": "Gulshan–Banani",
+"min": 4000,
+"max": 8000,
+"stars": 3
+},
+{
+"id": "h11",
+"bn": "ধানমন্ডির এসি হোটেল",
+"en": "AC hotels, Dhanmondi",
+"ab": "ধানমন্ডি",
+"ae": "Dhanmondi",
+"min": 3500,
+"max": 6500,
+"stars": 3
+},
+{
+"id": "h12",
+"bn": "বিমানবন্দর এলাকার ট্রানজিট হোটেল",
+"en": "Airport-area transit hotels",
+"ab": "কুর্মিটোলা–কুড়িল",
+"ae": "Kurmitola–Kuril",
+"min": 3000,
+"max": 6000,
+"stars": 3
+},
+{
+"id": "h13",
+"bn": "মতিঝিল–পল্টনের বাজেট হোটেল",
+"en": "Budget hotels, Motijheel–Paltan",
+"ab": "মতিঝিল–পল্টন",
+"ae": "Motijheel–Paltan",
+"min": 1500,
+"max": 3000,
+"stars": 2
+},
+{
+"id": "h14",
+"bn": "গেস্টহাউস ও হোস্টেল",
+"en": "Guesthouses & hostels",
+"ab": "ধানমন্ডি–মোহাম্মদপুর",
+"ae": "Dhanmondi–Mohammadpur",
+"min": 1000,
+"max": 2200,
+"stars": 1
+}
+]
+}
