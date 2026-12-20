@@ -3,3 +3,4 @@ window.TB_FIREBASE = {
   ownerEmail: "mdtoufikulislam113@gmail.com.owneroftripbuddybd",   // your exact login email (the only account that gets the admin panel)
   config: { apiKey: "", authDomain: "", projectId: "", appId: "" }
 };
+request.auth.token.email
