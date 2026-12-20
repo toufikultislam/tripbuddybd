@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a2a21">
+<title>TripBuddy | ঢাকা ভ্রমণ গাইড: দর্শনীয় স্থান, খাবার, হোটেল ও খরচ তুলনা</title>
+<meta name="description" content="TripBuddy: ঢাকার দর্শনীয় স্থান, খাবার ও হোটেলের তালিকা এবং আনুমানিক খরচ তুলনা, বাংলা ও English-এ।">
+<meta property="og:title" content="TripBuddy"><meta property="og:image" content="/logo.png">
+<link rel="icon" type="image/png" href="/logo.png"><link rel="apple-touch-icon" href="/logo.png"><link rel="manifest" href="/manifest.webmanifest">
+<style>
+:root{--bg:#0a2a21;--bg2:#07201a;--ink:#f4efe3;--mu:#b9c9bd;--gold:#d4af37;--line:rgba(244,239,227,.14);--serif:Georgia,"Times New Roman","Noto Serif Bengali",serif;--sans:system-ui,-apple-system,"Segoe UI","Noto Sans Bengali",Roboto,sans-serif}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.5}
+button,input{font:inherit;color:inherit}button{cursor:pointer}[hidden]{display:none!important}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;background:rgba(10,42,33,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header img{border-radius:9px;background:#fff}.brand{font-family:var(--serif);font-size:21px;flex:1}.brand b{color:var(--gold)}
+.ctl{display:flex;gap:6px}.ctl button{min-height:40px;min-width:40px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.06);font-size:14px}
+main{max-width:900px;margin:0 auto;padding-bottom:calc(80px + env(safe-area-inset-bottom))}
+.bar{padding:14px 16px 4px}.bar input{width:100%;min-height:46px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.07);font-size:16px}
+.fx{margin-top:8px;font-size:12px;color:var(--mu)}
+.list{display:grid;gap:14px;padding:12px 16px}.empty{padding:30px;text-align:center;color:var(--mu)}
+.pc{overflow:hidden;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.04)}
+.ph{position:relative;height:84px;display:grid;place-items:center;font-size:38px}.ph i{position:absolute;top:8px;left:12px;font-style:normal;font-size:12px;padding:2px 9px;border-radius:99px;background:rgba(0,0,0,.35);color:var(--gold)}
+.pb{padding:12px 14px 14px}.pb h3{margin:0;font-family:var(--serif);font-size:18px}.stars{color:var(--gold);font-size:13px}
+.ar{color:var(--mu);font-size:13px;margin-top:2px}.pb p{margin:8px 0 0;color:var(--ink);opacity:.88;font-size:14px}.pr{margin-top:10px;font-size:18px;font-weight:700;color:var(--gold)}
+.mt{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px;font-size:12px;color:var(--mu)}.bd{border:1px solid #f0b429;color:#f0b429;border-radius:99px;padding:1px 8px;font-weight:700}
+.lks{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.lk{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--gold);border-radius:20px;color:var(--gold);text-decoration:none;font-size:14px}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;background:var(--bg2);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:60px;border:0;background:none;color:var(--mu);font-size:12px}nav button span{font-size:20px}nav button[aria-current=true]{color:var(--gold);font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:10px;border:1px solid var(--gold);background:var(--gold);color:#1a1405;font-weight:700}.btn.ghost{background:none;color:var(--gold)}
+.fail{padding:60px 20px;text-align:center}
+.modal{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:16px;background:rgba(0,0,0,.6)}
+.mbox{width:min(440px,100%);max-height:86vh;overflow:auto;background:var(--bg);border:1px solid var(--gold);border-radius:16px;padding:16px}
+.mh{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.mh button{min-height:40px;min-width:40px;border-radius:10px;border:1px solid var(--line);background:none}
+.sts{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:10px 0}.st{padding:10px;border:1px solid var(--line);border-radius:12px}.st b{display:block;font-size:20px;color:var(--gold)}.st span{font-size:12px;color:var(--mu)}.mu{color:var(--mu);font-size:13px}
+@media(min-width:720px){.list{grid-template-columns:1fr 1fr}}
+/* Splash: plane lands on the Bangladesh map, smoke, logo reveal */
+#splash{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center;background:radial-gradient(ellipse at 50% 35%,#134c3b 0%,#0a2a21 55%,#061811 100%);animation:sOut .7s ease 8s forwards}
+#splash.gone{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .6s,visibility .6s}
+@keyframes sOut{to{opacity:0;visibility:hidden;pointer-events:none}}
+.stage{position:relative;width:min(80vw,330px);aspect-ratio:1}.stage svg{width:100%;height:100%;overflow:visible}
+.land{fill:url(#lg);stroke:#d4af37;stroke-width:2.5;stroke-linejoin:round;filter:drop-shadow(0 8px 18px rgba(0,0,0,.45));animation:dim 1s ease 3.5s forwards}@keyframes dim{to{opacity:.22}}
+.dot{fill:#e0253f}.pulse{fill:none;stroke:#e0253f;stroke-width:2.5;transform-box:fill-box;transform-origin:center;animation:pl 1.6s ease-out infinite}@keyframes pl{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(3.6)}}
+.smoke circle{fill:#f4efe3;opacity:0;transform-box:fill-box;transform-origin:center;animation:pf 2.4s ease-out forwards}
+@keyframes pf{0%{opacity:0;transform:translate(0,0) scale(.3)}30%{opacity:.95}100%{opacity:0;transform:translate(var(--dx),-60px) scale(2.8)}}
+.mark{position:absolute;left:50%;top:50%;width:46%;margin:-23% 0 0 -23%;border-radius:26%;border:3px solid var(--gold);background:#fff;opacity:0;transform:scale(.35) translateY(30px);filter:drop-shadow(0 12px 22px rgba(0,0,0,.5));animation:rv 1.1s cubic-bezier(.2,.9,.25,1.15) 3.7s forwards,fl 4s ease-in-out 4.9s infinite}
+@keyframes rv{to{opacity:1;transform:scale(1)}}@keyframes fl{50%{transform:translateY(-7px)}}
+.word{margin:14px 0 4px;font-family:var(--serif);font-size:38px;opacity:0;animation:up .9s ease 4.5s forwards}.word b{color:var(--gold)}
+.tag{margin:0;color:var(--mu);font-size:15px;opacity:0;animation:up .9s ease 4.8s forwards}
+.skip{margin-top:24px;min-height:46px;padding:0 22px;border-radius:24px;border:1px solid var(--line);background:rgba(255,255,255,.06);opacity:0;animation:up .6s ease 1s forwards}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.plane{display:none}.land{animation:none}.smoke,.pulse{display:none}.mark,.word,.tag,.skip{animation:up .01s forwards}}
+</style>
+</head>
+<body>
+<div id="splash" role="dialog" aria-label="TripBuddy">
+  <div class="stage">
+    <svg viewBox="0 0 512 512" aria-hidden="true">
+      <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b8a63"/><stop offset="1" stop-color="#0a4a37"/></linearGradient><filter id="bl"><feGaussianBlur stdDeviation="7"/></filter></defs>
+      <path class="land" d="M116 43 110 54 113 58 120 57 121 63 113 69 111 75 100 81 99 90 94 98 95 106 99 110 105 109 112 113 127 131 136 134 145 132 147 142 156 148 156 152 147 155 121 154 116 173 108 175 102 172 99 174 98 181 90 195 95 204 114 217 140 225 140 232 138 233 140 250 137 254 131 256 130 271 143 284 140 300 145 303 152 302 155 305 150 322 157 331 155 339 157 354 160 359 161 373 165 378 164 388 167 392 167 397 164 400 166 412 170 415 175 414 176 420 180 420 194 412 199 412 201 416 204 416 206 413 211 412 212 407 220 407 224 403 225 396 233 396 234 404 244 410 262 402 267 402 270 405 273 402 278 402 291 382 295 382 296 387 302 386 303 390 313 382 316 371 310 357 321 351 324 345 330 345 329 338 335 337 353 356 353 368 365 392 365 397 361 399 360 410 363 418 362 426 369 430 375 441 376 453 384 461 393 480 397 481 392 468 392 459 388 454 388 440 393 434 401 433 404 437 411 437 414 445 420 440 416 426 417 399 414 387 416 380 411 356 411 342 406 334 406 329 401 324 399 309 401 297 394 267 384 265 379 270 375 270 373 266 370 266 370 282 357 296 359 313 354 318 346 320 342 317 337 302 333 298 326 298 317 277 317 265 320 263 322 250 329 247 332 238 345 239 349 234 356 235 358 231 367 234 369 222 385 213 385 207 390 203 394 181 408 180 410 178 409 173 400 164 380 154 354 157 346 155 335 157 323 153 302 156 260 156 231 146 223 146 221 136 224 128 224 118 221 103 225 96 210 75 206 75 201 91 185 90 172 81 169 73 170 68 166 61 157 57 154 60 154 68 147 70 132 55 128 55 120 49 118 43Z"/>
+      <circle class="pulse" cx="229" cy="231" r="7"/><circle class="dot" cx="229" cy="231" r="7"/>
+      <g class="smoke" filter="url(#bl)">
+        <circle cx="229" cy="231" r="34" style="--dx:-8px;animation-delay:3.1s"/>
+        <circle cx="212" cy="240" r="30" style="--dx:-34px;animation-delay:3.2s"/>
+        <circle cx="248" cy="238" r="32" style="--dx:32px;animation-delay:3.25s"/>
+        <circle cx="222" cy="218" r="26" style="--dx:-14px;animation-delay:3.3s"/>
+        <circle cx="240" cy="220" r="24" style="--dx:16px;animation-delay:3.4s"/>
+      </g>
+      <g class="plane"><g>
+        <animateMotion dur="2.6s" begin="0.4s" fill="freeze" rotate="auto" path="M-70,40 C130,0 190,150 229,231" calcMode="spline" keyTimes="0;1" keySplines=".35 .1 .45 1"/>
+        <g><animateTransform attributeName="transform" type="scale" values="2.8;1.5" dur="2.6s" begin="0.4s" fill="freeze"/><animate attributeName="opacity" values="1;0" dur="0.3s" begin="3s" fill="freeze"/>
+          <path d="M22 0C18-2 10-3 4-3L-8-16h-6L-8-3h-10l-4-5h-4l4 8-4 8h4l4-5h10l-6 13h6L4 3c6 0 14-1 18-3Z" fill="#f4efe3" stroke="#0a2a21" stroke-width=".8"/></g>
+      </g></g>
+    </svg>
+    <img class="mark" src="/logo.png" alt="">
+  </div>
+  <div class="word">Trip<b>Buddy</b></div>
+  <p class="tag">ঢাকা ভ্রমণের বিশ্বস্ত সঙ্গী</p>
+  <button class="skip" id="skip" type="button">এগিয়ে যান (Skip) ›</button>
+</div>
+<div id="app"><div class="fail"><p>লোড হচ্ছে… / Loading…</p></div></div>
+<noscript><p style="padding:20px">TripBuddy চালাতে JavaScript চালু করুন।</p></noscript>
+<script src="/firebase-config.js"></script>
+<script src="/comparison.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

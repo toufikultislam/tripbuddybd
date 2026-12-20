@@ -1,0 +1,33 @@
+{
+"version":1,"updated":"2026-12-20",
+"disclaimer":{"bn":"সব দাম আনুমানিক ও হাতে সংগৃহীত (লাইভ নয়)। বুকিং বা যাত্রার আগে সংশ্লিষ্ট প্ল্যাটফর্মে যাচাই করুন।","en":"All prices are curated estimates (not live). Verify on the platform before booking or travelling."},
+"offers":[
+{"id":"none","name":{"bn":"কোনো অফার নয়","en":"No offer"},"percent":0,"max":0,"applies":[]},
+{"id":"bkash","name":{"bn":"bKash","en":"bKash"},"percent":5,"max":300,"applies":["ride","food"]},
+{"id":"nagad","name":{"bn":"Nagad","en":"Nagad"},"percent":5,"max":250,"applies":["ride","food"]},
+{"id":"card","name":{"bn":"ব্যাংক কার্ড","en":"Bank card"},"percent":10,"max":1000,"applies":["hotel"]}
+],
+"destinations":{
+"dhaka":{"status":"active","updated":"2026-12-20","name":{"bn":"ঢাকা","en":"Dhaka"},
+ "hotels":[
+ {"id":"budget","name":{"bn":"বাজেট হোটেল (পল্টন–মতিঝিল)","en":"Budget hotel (Paltan–Motijheel)"},"min":1500,"typ":2200,"max":3000},
+ {"id":"mid","name":{"bn":"মিড-রেঞ্জ এসি হোটেল (ধানমন্ডি–বনানী)","en":"Mid-range AC hotel (Dhanmondi–Banani)"},"min":4000,"typ":6000,"max":8500},
+ {"id":"premium","name":{"bn":"প্রিমিয়াম ফাইভ-স্টার (গুলশান–বনানী)","en":"Premium 5-star (Gulshan–Banani)"},"min":10000,"typ":16000,"max":25000}],
+ "hotelLinks":[{"label":"Booking.com","url":"https://www.booking.com/searchresults.html?ss=Dhaka"},{"label":"Google Hotels","url":"https://www.google.com/travel/hotels/Dhaka"},{"label":"Google Maps","url":"https://www.google.com/maps/search/?api=1&query=hotels+in+Dhaka"}],
+ "ride":{"variance":[0.9,1.3],
+  "modes":[
+  {"id":"bike","name":{"bn":"বাইক রাইড","en":"Bike ride"},"base":30,"perKm":14,"min":50,"cap":1},
+  {"id":"cng","name":{"bn":"সিএনজি অটোরিকশা","en":"CNG auto-rickshaw"},"base":40,"perKm":25,"min":80,"cap":3},
+  {"id":"car","name":{"bn":"রাইড-শেয়ার কার","en":"Ride-share car"},"base":100,"perKm":35,"min":150,"cap":4}],
+  "routes":[
+  {"id":"r1","label":{"bn":"বিমানবন্দর → গুলশান","en":"Airport → Gulshan"},"from":"Hazrat Shahjalal International Airport, Dhaka","to":"Gulshan 2, Dhaka","km":8},
+  {"id":"r2","label":{"bn":"বিমানবন্দর → মতিঝিল","en":"Airport → Motijheel"},"from":"Hazrat Shahjalal International Airport, Dhaka","to":"Motijheel, Dhaka","km":15},
+  {"id":"r3","label":{"bn":"গুলশান → ধানমন্ডি","en":"Gulshan → Dhanmondi"},"from":"Gulshan 2, Dhaka","to":"Dhanmondi 27, Dhaka","km":9},
+  {"id":"r4","label":{"bn":"মতিঝিল → লালবাগ কেল্লা","en":"Motijheel → Lalbagh Fort"},"from":"Motijheel, Dhaka","to":"Lalbagh Fort, Dhaka","km":6}],
+  "links":[{"label":"Pathao","url":"https://pathao.com/"},{"label":"Uber","url":"https://www.uber.com/bd/en/"}]},
+ "food":{"tiers":[
+  {"id":"budget","name":{"bn":"বাজেট (স্থানীয় হোটেল, পুরান ঢাকা)","en":"Budget (local eateries, Old Dhaka)"},"min":350,"typ":450,"max":600},
+  {"id":"mid","name":{"bn":"মিড-রেঞ্জ রেস্টুরেন্ট","en":"Mid-range restaurants"},"min":800,"typ":1100,"max":1400},
+  {"id":"premium","name":{"bn":"প্রিমিয়াম ডাইনিং","en":"Premium dining"},"min":2000,"typ":2600,"max":3500}],
+  "links":[{"label":"Google Maps","url":"https://www.google.com/maps/search/?api=1&query=restaurants+in+Dhaka"},{"label":"foodpanda","url":"https://www.foodpanda.com.bd/"}]}}
+}}
