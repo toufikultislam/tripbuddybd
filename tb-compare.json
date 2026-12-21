@@ -1,0 +1,694 @@
+{
+"version": 1,
+"updated": "2026-12-20",
+"disclaimer": {
+"bn": "সব দাম আনুমানিক ও হাতে সংগৃহীত (লাইভ নয়)। বুকিং বা যাত্রার আগে সংশ্লিষ্ট প্ল্যাটফর্মে যাচাই করুন।",
+"en": "All prices are curated estimates (not live). Verify on the platform before booking or travelling."
+},
+"offers": [
+{
+"id": "none",
+"name": {
+"bn": "কোনো অফার নয়",
+"en": "No offer"
+},
+"percent": 0,
+"max": 0,
+"applies": []
+},
+{
+"id": "bkash",
+"name": {
+"bn": "bKash",
+"en": "bKash"
+},
+"percent": 5,
+"max": 300,
+"applies": [
+"ride",
+"food"
+]
+},
+{
+"id": "nagad",
+"name": {
+"bn": "Nagad",
+"en": "Nagad"
+},
+"percent": 5,
+"max": 250,
+"applies": [
+"ride",
+"food"
+]
+},
+{
+"id": "card",
+"name": {
+"bn": "ব্যাংক কার্ড",
+"en": "Bank card"
+},
+"percent": 10,
+"max": 1000,
+"applies": [
+"hotel"
+]
+}
+],
+"destinations": {
+"dhaka": {
+"status": "active",
+"updated": "2026-12-20",
+"name": {
+"bn": "ঢাকা",
+"en": "Dhaka"
+},
+"hotels": [
+{
+"id": "budget",
+"name": {
+"bn": "বাজেট হোটেল (পল্টন–মতিঝিল)",
+"en": "Budget hotel (Paltan–Motijheel)"
+},
+"min": 1500,
+"typ": 2200,
+"max": 3000
+},
+{
+"id": "mid",
+"name": {
+"bn": "মিড-রেঞ্জ এসি হোটেল (ধানমন্ডি–বনানী)",
+"en": "Mid-range AC hotel (Dhanmondi–Banani)"
+},
+"min": 4000,
+"typ": 6000,
+"max": 8500
+},
+{
+"id": "premium",
+"name": {
+"bn": "প্রিমিয়াম ফাইভ-স্টার (গুলশান–বনানী)",
+"en": "Premium 5-star (Gulshan–Banani)"
+},
+"min": 10000,
+"typ": 16000,
+"max": 25000
+}
+],
+"hotelLinks": [
+{
+"label": "Booking.com",
+"url": "https://www.booking.com/searchresults.html?ss=Dhaka"
+},
+{
+"label": "Google Hotels",
+"url": "https://www.google.com/travel/hotels/Dhaka"
+},
+{
+"label": "Google Maps",
+"url": "https://www.google.com/maps/search/?api=1&query=hotels+in+Dhaka"
+}
+],
+"ride": {
+"variance": [
+0.9,
+1.3
+],
+"modes": [
+{
+"id": "bike",
+"name": {
+"bn": "বাইক রাইড",
+"en": "Bike ride"
+},
+"base": 30,
+"perKm": 14,
+"min": 50,
+"cap": 1
+},
+{
+"id": "cng",
+"name": {
+"bn": "সিএনজি অটোরিকশা",
+"en": "CNG auto-rickshaw"
+},
+"base": 40,
+"perKm": 25,
+"min": 80,
+"cap": 3
+},
+{
+"id": "car",
+"name": {
+"bn": "রাইড-শেয়ার কার",
+"en": "Ride-share car"
+},
+"base": 100,
+"perKm": 35,
+"min": 150,
+"cap": 4
+}
+],
+"routes": [
+{
+"id": "r1",
+"label": {
+"bn": "বিমানবন্দর → গুলশান",
+"en": "Airport → Gulshan"
+},
+"from": "Hazrat Shahjalal International Airport, Dhaka",
+"to": "Gulshan 2, Dhaka",
+"km": 8
+},
+{
+"id": "r2",
+"label": {
+"bn": "বিমানবন্দর → মতিঝিল",
+"en": "Airport → Motijheel"
+},
+"from": "Hazrat Shahjalal International Airport, Dhaka",
+"to": "Motijheel, Dhaka",
+"km": 15
+},
+{
+"id": "r3",
+"label": {
+"bn": "গুলশান → ধানমন্ডি",
+"en": "Gulshan → Dhanmondi"
+},
+"from": "Gulshan 2, Dhaka",
+"to": "Dhanmondi 27, Dhaka",
+"km": 9
+},
+{
+"id": "r4",
+"label": {
+"bn": "মতিঝিল → লালবাগ কেল্লা",
+"en": "Motijheel → Lalbagh Fort"
+},
+"from": "Motijheel, Dhaka",
+"to": "Lalbagh Fort, Dhaka",
+"km": 6
+}
+],
+"links": [
+{
+"label": "Pathao",
+"url": "https://pathao.com/"
+},
+{
+"label": "Uber",
+"url": "https://www.uber.com/bd/en/"
+}
+],
+"roadFactor": 1.4,
+"locations": [
+{
+"id": "airport",
+"bn": "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দর",
+"en": "Hazrat Shahjalal Int'l Airport",
+"lat": 23.8433,
+"lng": 90.3978,
+"g": "t"
+},
+{
+"id": "kamalapur",
+"bn": "কমলাপুর রেলস্টেশন",
+"en": "Kamalapur Railway Station",
+"lat": 23.731,
+"lng": 90.426,
+"g": "t"
+},
+{
+"id": "sadarghat",
+"bn": "সদরঘাট লঞ্চ টার্মিনাল",
+"en": "Sadarghat Launch Terminal",
+"lat": 23.706,
+"lng": 90.411,
+"g": "t"
+},
+{
+"id": "gabtoli",
+"bn": "গাবতলী বাস টার্মিনাল",
+"en": "Gabtoli Bus Terminal",
+"lat": 23.7795,
+"lng": 90.344,
+"g": "t"
+},
+{
+"id": "mohakhalibus",
+"bn": "মহাখালী বাস টার্মিনাল",
+"en": "Mohakhali Bus Terminal",
+"lat": 23.7788,
+"lng": 90.3965,
+"g": "t"
+},
+{
+"id": "sayedabad",
+"bn": "সায়েদাবাদ বাস টার্মিনাল",
+"en": "Sayedabad Bus Terminal",
+"lat": 23.7122,
+"lng": 90.4352,
+"g": "t"
+},
+{
+"id": "gulshan1",
+"bn": "গুলশান ১",
+"en": "Gulshan 1",
+"lat": 23.7806,
+"lng": 90.4167,
+"g": "a"
+},
+{
+"id": "gulshan2",
+"bn": "গুলশান ২",
+"en": "Gulshan 2",
+"lat": 23.7925,
+"lng": 90.4143,
+"g": "a"
+},
+{
+"id": "banani",
+"bn": "বনানী",
+"en": "Banani",
+"lat": 23.794,
+"lng": 90.4043,
+"g": "a"
+},
+{
+"id": "baridhara",
+"bn": "বারিধারা",
+"en": "Baridhara",
+"lat": 23.804,
+"lng": 90.4215,
+"g": "a"
+},
+{
+"id": "uttara",
+"bn": "উত্তরা",
+"en": "Uttara",
+"lat": 23.8759,
+"lng": 90.3795,
+"g": "a"
+},
+{
+"id": "mirpur10",
+"bn": "মিরপুর ১০",
+"en": "Mirpur 10",
+"lat": 23.8069,
+"lng": 90.3687,
+"g": "a"
+},
+{
+"id": "mirpur1",
+"bn": "মিরপুর ১",
+"en": "Mirpur 1",
+"lat": 23.7956,
+"lng": 90.3537,
+"g": "a"
+},
+{
+"id": "dhanmondi",
+"bn": "ধানমন্ডি",
+"en": "Dhanmondi",
+"lat": 23.7461,
+"lng": 90.3742,
+"g": "a"
+},
+{
+"id": "mohammadpur",
+"bn": "মোহাম্মদপুর",
+"en": "Mohammadpur",
+"lat": 23.7602,
+"lng": 90.3586,
+"g": "a"
+},
+{
+"id": "farmgate",
+"bn": "ফার্মগেট",
+"en": "Farmgate",
+"lat": 23.7561,
+"lng": 90.3872,
+"g": "a"
+},
+{
+"id": "karwanbazar",
+"bn": "কারওয়ান বাজার",
+"en": "Karwan Bazar",
+"lat": 23.751,
+"lng": 90.3935,
+"g": "a"
+},
+{
+"id": "shahbag",
+"bn": "শাহবাগ",
+"en": "Shahbag",
+"lat": 23.739,
+"lng": 90.3958,
+"g": "a"
+},
+{
+"id": "paltan",
+"bn": "পল্টন",
+"en": "Paltan",
+"lat": 23.731,
+"lng": 90.413,
+"g": "a"
+},
+{
+"id": "motijheel",
+"bn": "মতিঝিল",
+"en": "Motijheel",
+"lat": 23.733,
+"lng": 90.4172,
+"g": "a"
+},
+{
+"id": "gulistan",
+"bn": "গুলিস্তান",
+"en": "Gulistan",
+"lat": 23.7233,
+"lng": 90.4122,
+"g": "a"
+},
+{
+"id": "chawkbazar",
+"bn": "চকবাজার",
+"en": "Chawkbazar",
+"lat": 23.718,
+"lng": 90.3985,
+"g": "a"
+},
+{
+"id": "wari",
+"bn": "ওয়ারী",
+"en": "Wari",
+"lat": 23.7142,
+"lng": 90.4192,
+"g": "a"
+},
+{
+"id": "jatrabari",
+"bn": "যাত্রাবাড়ী",
+"en": "Jatrabari",
+"lat": 23.7107,
+"lng": 90.4344,
+"g": "a"
+},
+{
+"id": "malibagh",
+"bn": "মালিবাগ",
+"en": "Malibagh",
+"lat": 23.749,
+"lng": 90.4132,
+"g": "a"
+},
+{
+"id": "rampura",
+"bn": "রামপুরা",
+"en": "Rampura",
+"lat": 23.759,
+"lng": 90.427,
+"g": "a"
+},
+{
+"id": "badda",
+"bn": "বাড্ডা",
+"en": "Badda",
+"lat": 23.7805,
+"lng": 90.426,
+"g": "a"
+},
+{
+"id": "khilgaon",
+"bn": "খিলগাঁও",
+"en": "Khilgaon",
+"lat": 23.751,
+"lng": 90.429,
+"g": "a"
+},
+{
+"id": "tejgaon",
+"bn": "তেজগাঁও",
+"en": "Tejgaon",
+"lat": 23.7637,
+"lng": 90.3935,
+"g": "a"
+},
+{
+"id": "mohakhali",
+"bn": "মহাখালী",
+"en": "Mohakhali",
+"lat": 23.778,
+"lng": 90.4,
+"g": "a"
+},
+{
+"id": "bashundhara",
+"bn": "বসুন্ধরা আবাসিক এলাকা",
+"en": "Bashundhara R/A",
+"lat": 23.819,
+"lng": 90.431,
+"g": "a"
+},
+{
+"id": "khilkhet",
+"bn": "খিলক্ষেত",
+"en": "Khilkhet",
+"lat": 23.829,
+"lng": 90.42,
+"g": "a"
+},
+{
+"id": "agargaon",
+"bn": "আগারগাঁও",
+"en": "Agargaon",
+"lat": 23.778,
+"lng": 90.379,
+"g": "a"
+},
+{
+"id": "shyamoli",
+"bn": "শ্যামলী",
+"en": "Shyamoli",
+"lat": 23.774,
+"lng": 90.365,
+"g": "a"
+},
+{
+"id": "newmarket",
+"bn": "নিউ মার্কেট",
+"en": "New Market",
+"lat": 23.7336,
+"lng": 90.385,
+"g": "a"
+},
+{
+"id": "azimpur",
+"bn": "আজিমপুর",
+"en": "Azimpur",
+"lat": 23.7265,
+"lng": 90.387,
+"g": "a"
+},
+{
+"id": "kakrail",
+"bn": "কাকরাইল",
+"en": "Kakrail",
+"lat": 23.7385,
+"lng": 90.409,
+"g": "a"
+},
+{
+"id": "cantonment",
+"bn": "ঢাকা সেনানিবাস",
+"en": "Dhaka Cantonment",
+"lat": 23.8,
+"lng": 90.404,
+"g": "a"
+},
+{
+"id": "tongi",
+"bn": "টঙ্গী",
+"en": "Tongi",
+"lat": 23.897,
+"lng": 90.405,
+"g": "a"
+},
+{
+"id": "savar",
+"bn": "সাভার",
+"en": "Savar",
+"lat": 23.917,
+"lng": 90.255,
+"g": "a"
+},
+{
+"id": "keraniganj",
+"bn": "কেরানীগঞ্জ",
+"en": "Keraniganj",
+"lat": 23.693,
+"lng": 90.38,
+"g": "a"
+},
+{
+"id": "ahsanmanzil",
+"bn": "আহসান মঞ্জিল",
+"en": "Ahsan Manzil",
+"lat": 23.7086,
+"lng": 90.406,
+"g": "l"
+},
+{
+"id": "lalbagh",
+"bn": "লালবাগ কেল্লা",
+"en": "Lalbagh Fort",
+"lat": 23.7189,
+"lng": 90.3883,
+"g": "l"
+},
+{
+"id": "sangsad",
+"bn": "জাতীয় সংসদ ভবন",
+"en": "Jatiya Sangsad Bhaban",
+"lat": 23.7625,
+"lng": 90.3783,
+"g": "l"
+},
+{
+"id": "hatirjheel",
+"bn": "হাতিরঝিল",
+"en": "Hatirjheel",
+"lat": 23.749,
+"lng": 90.412,
+"g": "l"
+},
+{
+"id": "dhanmondilake",
+"bn": "ধানমন্ডি লেক",
+"en": "Dhanmondi Lake",
+"lat": 23.7465,
+"lng": 90.376,
+"g": "l"
+},
+{
+"id": "ramnapark",
+"bn": "রমনা পার্ক",
+"en": "Ramna Park",
+"lat": 23.7378,
+"lng": 90.401,
+"g": "l"
+},
+{
+"id": "suhrawardy",
+"bn": "সোহরাওয়ার্দী উদ্যান",
+"en": "Suhrawardy Udyan",
+"lat": 23.736,
+"lng": 90.395,
+"g": "l"
+},
+{
+"id": "nationalmuseum",
+"bn": "জাতীয় জাদুঘর",
+"en": "National Museum",
+"lat": 23.739,
+"lng": 90.3958,
+"g": "l"
+},
+{
+"id": "starmosque",
+"bn": "তারা মসজিদ",
+"en": "Star Mosque",
+"lat": 23.716,
+"lng": 90.4,
+"g": "l"
+},
+{
+"id": "baitulmukarram",
+"bn": "বায়তুল মোকাররম",
+"en": "Baitul Mukarram",
+"lat": 23.73,
+"lng": 90.4125,
+"g": "l"
+},
+{
+"id": "shaheedminar",
+"bn": "কেন্দ্রীয় শহীদ মিনার",
+"en": "Central Shaheed Minar",
+"lat": 23.732,
+"lng": 90.3965,
+"g": "l"
+},
+{
+"id": "dhakeshwari",
+"bn": "ঢাকেশ্বরী মন্দির",
+"en": "Dhakeshwari Temple",
+"lat": 23.7236,
+"lng": 90.388,
+"g": "l"
+},
+{
+"id": "curzonhall",
+"bn": "কার্জন হল",
+"en": "Curzon Hall",
+"lat": 23.729,
+"lng": 90.3977,
+"g": "l"
+},
+{
+"id": "armenianchurch",
+"bn": "আর্মেনিয়ান গির্জা",
+"en": "Armenian Church",
+"lat": 23.715,
+"lng": 90.406,
+"g": "l"
+}
+]
+},
+"food": {
+"tiers": [
+{
+"id": "budget",
+"name": {
+"bn": "বাজেট (স্থানীয় হোটেল, পুরান ঢাকা)",
+"en": "Budget (local eateries, Old Dhaka)"
+},
+"min": 350,
+"typ": 450,
+"max": 600
+},
+{
+"id": "mid",
+"name": {
+"bn": "মিড-রেঞ্জ রেস্টুরেন্ট",
+"en": "Mid-range restaurants"
+},
+"min": 800,
+"typ": 1100,
+"max": 1400
+},
+{
+"id": "premium",
+"name": {
+"bn": "প্রিমিয়াম ডাইনিং",
+"en": "Premium dining"
+},
+"min": 2000,
+"typ": 2600,
+"max": 3500
+}
+],
+"links": [
+{
+"label": "Google Maps",
+"url": "https://www.google.com/maps/search/?api=1&query=restaurants+in+Dhaka"
+},
+{
+"label": "foodpanda",
+"url": "https://www.foodpanda.com.bd/"
+}
+]
+}
+}
+}
+}
