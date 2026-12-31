@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tripbuddybd.vercel.app/sitemap.xml
